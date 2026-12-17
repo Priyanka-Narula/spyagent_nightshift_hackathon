@@ -1,0 +1,31 @@
+{
+  "name": "omega-nightshift",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Omega agent team for overnight code health and dependency maintenance",
+  "type": "module",
+  "engines": {
+    "node": ">=22.18.0"
+  },
+  "scripts": {
+    "nightshift": "node src/cli.js",
+    "scout": "node src/cli.js scout",
+    "fix": "node src/cli.js fix",
+    "report": "node src/cli.js report",
+    "test": "node --test --test-force-exit \"test/**/*.test.js\"",
+    "coverage": "node scripts/coverage.js",
+    "lint": "eslint ."
+  },
+  "dependencies": {
+    "@future-agi/omega-core": "1.5.0",
+    "@future-agi/omega-memory": "1.5.0",
+    "@future-agi/omega-sdk": "1.5.0"
+  },
+  "devDependencies": {
+    "@eslint/js": "^10.0.1",
+    "@sonar/scan": "^5.1.0",
+    "eslint": "^10.17.0",
+    "eslint-plugin-sonarjs": "^4.2.3",
+    "globals": "^17.15.0"
+  }
+}
