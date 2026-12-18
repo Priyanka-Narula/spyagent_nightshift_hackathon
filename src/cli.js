@@ -7,6 +7,18 @@ import { writeReport } from "./report.js";
 
 const USAGE = "usage: node src/cli.js [all | scout | fix | report | approve <task id>]";
 
+const HELP = `${USAGE}
+
+commands:
+  all      scout, fix and report (default)
+  scout    scan for issues only
+  fix      fix queued tasks only
+  report   write and print the morning report
+  approve  queue a task by id
+
+options:
+  -h, --help  show this help`;
+
 function approve(config, id) {
   const release = acquireLock(config.runsDir);
   try {
@@ -18,6 +30,10 @@ function approve(config, id) {
 }
 
 async function main([command = "all", argument]) {
+  if (command === "--help" || command === "-h") {
+    console.log(HELP);
+    return;
+  }
   loadEnvFile();
   const config = loadConfig();
   if (command === "report") {
