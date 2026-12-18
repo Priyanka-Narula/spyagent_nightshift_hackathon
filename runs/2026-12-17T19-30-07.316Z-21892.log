@@ -1,0 +1,12 @@
+{"time":"2026-12-17T19:30:07.317Z","step":"nightshift","message":"started","command":"all","resumingFrom":{"agent":"fixer","task":"github:1","step":"prepare_workspace"}}
+{"time":"2026-12-17T19:30:07.338Z","step":"scout.scan_dependencies","message":"started"}
+{"time":"2026-12-17T19:30:29.443Z","step":"scout.scan_dependencies","message":"finished","summary":{"status":"ok","found":0}}
+{"time":"2026-12-17T19:30:29.448Z","step":"scout.scan_github","message":"started"}
+{"time":"2026-12-17T19:30:30.002Z","step":"scout.scan_github","message":"finished","summary":{"status":"ok","found":3}}
+{"time":"2026-12-17T19:30:30.006Z","step":"scout.scan_sonar","message":"started"}
+{"time":"2026-12-17T19:30:30.707Z","step":"scout.scan_sonar","message":"finished","summary":{"status":"ok","found":0}}
+{"time":"2026-12-17T19:30:30.716Z","step":"scout.queue_tasks","message":"started"}
+{"time":"2026-12-17T19:30:30.720Z","step":"scout.queue_tasks","message":"finished","summary":{"added":0}}
+{"time":"2026-12-17T19:30:30.743Z","step":"fixer[github:3].apply_fix","message":"started"}
+{"time":"2026-12-17T19:30:31.095Z","step":"fixer[github:3].apply_fix","message":"failed","error":"The memory key file is readable by other users or is owned by another user. Run chmod 600 on it (as its owner) before it is used."}
+{"time":"2026-12-17T19:30:31.114Z","step":"nightshift","message":"crashed","error":"The memory key file is readable by other users or is owned by another user. Run chmod 600 on it (as its owner) before it is used."}

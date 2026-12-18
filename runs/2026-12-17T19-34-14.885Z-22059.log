@@ -1,0 +1,12 @@
+{"time":"2026-12-17T19:34:14.887Z","step":"nightshift","message":"started","command":"all","resumingFrom":{"agent":"fixer","task":"github:3","step":"prepare_workspace"}}
+{"time":"2026-12-17T19:34:14.902Z","step":"scout.scan_dependencies","message":"started"}
+{"time":"2026-12-17T19:34:37.186Z","step":"scout.scan_dependencies","message":"finished","summary":{"status":"ok","found":0}}
+{"time":"2026-12-17T19:34:37.191Z","step":"scout.scan_github","message":"started"}
+{"time":"2026-12-17T19:34:37.733Z","step":"scout.scan_github","message":"finished","summary":{"status":"ok","found":3}}
+{"time":"2026-12-17T19:34:37.737Z","step":"scout.scan_sonar","message":"started"}
+{"time":"2026-12-17T19:34:38.309Z","step":"scout.scan_sonar","message":"finished","summary":{"status":"ok","found":0}}
+{"time":"2026-12-17T19:34:38.317Z","step":"scout.queue_tasks","message":"started"}
+{"time":"2026-12-17T19:34:38.321Z","step":"scout.queue_tasks","message":"finished","summary":{"added":0}}
+{"time":"2026-12-17T19:34:38.345Z","step":"fixer[github:3].apply_fix","message":"started"}
+{"time":"2026-12-17T19:34:38.698Z","step":"fixer[github:3].apply_fix","message":"failed","error":"A write into the memory store directory was refused: target is symlink. Nothing was written."}
+{"time":"2026-12-17T19:34:38.716Z","step":"nightshift","message":"crashed","error":"A write into the memory store directory was refused: target is symlink. Nothing was written."}
