@@ -1,0 +1,10 @@
+{"time":"2026-12-17T23:49:31.364Z","step":"nightshift","message":"started","command":"all","resumingFrom":{"agent":"scout","step":"final","at":"2026-12-17T23:18:44.292Z"}}
+{"time":"2026-12-17T23:49:31.376Z","step":"scout.scan_dependencies","message":"started"}
+{"time":"2026-12-17T23:49:53.334Z","step":"scout.scan_dependencies","message":"finished","summary":{"status":"ok","found":0}}
+{"time":"2026-12-17T23:49:53.337Z","step":"scout.scan_github","message":"started"}
+{"time":"2026-12-17T23:49:53.863Z","step":"scout.scan_github","message":"finished","summary":{"status":"ok","found":3}}
+{"time":"2026-12-17T23:49:53.864Z","step":"scout.scan_sonar","message":"started"}
+{"time":"2026-12-17T23:49:54.466Z","step":"scout.scan_sonar","message":"finished","summary":{"status":"ok","found":0}}
+{"time":"2026-12-17T23:49:54.469Z","step":"scout.queue_tasks","message":"started"}
+{"time":"2026-12-17T23:49:54.469Z","step":"scout.queue_tasks","message":"finished","summary":{"added":0}}
+{"time":"2026-12-17T23:49:54.473Z","step":"nightshift","message":"finished"}

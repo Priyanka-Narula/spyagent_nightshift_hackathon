@@ -1,0 +1,10 @@
+{"time":"2026-12-17T19:13:55.446Z","step":"nightshift","message":"started","command":"all","resumingFrom":null}
+{"time":"2026-12-17T19:13:55.466Z","step":"scout.scan_dependencies","message":"started"}
+{"time":"2026-12-17T19:14:17.748Z","step":"scout.scan_dependencies","message":"finished","summary":{"status":"ok","found":0}}
+{"time":"2026-12-17T19:14:17.753Z","step":"scout.scan_github","message":"started"}
+{"time":"2026-12-17T19:14:18.234Z","step":"scout.scan_github","message":"finished","summary":{"status":"ok","found":0}}
+{"time":"2026-12-17T19:14:18.238Z","step":"scout.scan_sonar","message":"started"}
+{"time":"2026-12-17T19:14:18.573Z","step":"scout.scan_sonar","message":"finished","summary":{"status":"ok","found":0}}
+{"time":"2026-12-17T19:14:18.578Z","step":"scout.queue_tasks","message":"started"}
+{"time":"2026-12-17T19:14:18.582Z","step":"scout.queue_tasks","message":"finished","summary":{"added":0}}
+{"time":"2026-12-17T19:14:18.597Z","step":"nightshift","message":"finished"}
