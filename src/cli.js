@@ -1,4 +1,5 @@
 #!/usr/bin/env node
+import { readFileSync } from "node:fs";
 import path from "node:path";
 import { loadConfig, loadEnvFile } from "./config.js";
 import { StateStore, acquireLock } from "./lib/state.js";
@@ -17,7 +18,16 @@ function approve(config, id) {
   }
 }
 
+function packageVersion() {
+  const file = new URL("../package.json", import.meta.url);
+  return JSON.parse(readFileSync(file, "utf8")).version;
+}
+
 async function main([command = "all", argument]) {
+  if (command === "--version" || command === "-v") {
+    console.log(packageVersion());
+    return;
+  }
   loadEnvFile();
   const config = loadConfig();
   if (command === "report") {
